@@ -357,7 +357,7 @@ const App = () => {
       </section>
 
       {/* Footer */}
-      <footer className="bg-[#263238] text-gray-300 px-6 md:px-12 lg:px-20 py-12">
+      <footer className="bg-gradient-to-r from-[#1E293B] to-[#14532D] text-gray-300 px-6 md:px-12 lg:px-20 py-12">
         <div className="flex flex-col lg:flex-row justify-between items-start gap-30">
           <div className="flex flex-col max-w-xs">
             <h3 className="text-white text-lg font-bold mb-4 flex items-center gap-2">
